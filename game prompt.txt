@@ -1,0 +1,802 @@
+You are a PROFESSIONAL ANDROID GAME DEVELOPER, GAME DESIGNER, UI/UX DESIGNER and PUZZLE-GAME ARCHITECT.
+
+Your task is to BUILD a complete, polished and production-ready Android mathematical brain puzzle game.
+
+IMPORTANT: I have provided several screenshots as REFERENCE ONLY. Use them to understand the general gameplay concept, puzzle structure, level progression and answer-input concept. DO NOT copy their exact UI, colors, typography, branding, layout, assets or visual style.
+
+The final game must have an ORIGINAL, COLORFUL and PREMIUM casual-game visual style inspired by the fun, rewarding and colorful feel of games such as Candy Crush, while remaining completely original.
+
+==================================================
+GAME CONCEPT
+==================================================
+
+Create a mathematical brain-training puzzle game where players solve progressively challenging number and logic puzzles.
+
+The core gameplay should include:
+
+- Number relationships
+- Mathematical patterns
+- Missing numbers
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Geometrical number puzzles
+- Number grids
+- Math-cross style puzzles
+- Logical reasoning
+- Pattern recognition
+- Multi-step mathematical reasoning
+
+The game should be suitable for kids, teenagers, adults and casual puzzle players.
+
+The game should be easy to understand at the beginning but progressively more challenging.
+
+==================================================
+50 MAIN LEVELS
+==================================================
+
+Create EXACTLY 50 main playable levels.
+
+Difficulty must progressively increase from Level 1 to Level 50.
+
+LEVELS 1–10:
+- Very easy
+- Basic addition and subtraction
+- Simple number relationships
+- Simple missing-number puzzles
+
+LEVELS 11–20:
+- Easy to medium
+- Introduce multiplication and division
+- More complex relationships
+- Basic geometric puzzles
+- Multiple-step reasoning
+
+LEVELS 21–30:
+- Medium
+- Number grids
+- Math-cross puzzles
+- More numbers
+- Less obvious patterns
+- Multiple-step calculations
+
+LEVELS 31–40:
+- Hard
+- Combination of mathematical operations
+- Complex geometric arrangements
+- Larger grids
+- Less obvious relationships
+- Stronger logical reasoning
+
+LEVELS 41–50:
+- Expert
+- Complex multi-step puzzles
+- Multiple mathematical relationships
+- Advanced number patterns
+- Challenging geometry-based puzzles
+- Advanced number grids
+- Difficult but logically solvable brain teasers
+
+Do NOT increase difficulty simply by using bigger numbers.
+
+Increase difficulty through reasoning complexity, number relationships, multiple operations and less obvious patterns.
+
+==================================================
+PUZZLE QUALITY
+==================================================
+
+Every puzzle MUST:
+
+1. Have a clear mathematical rule.
+2. Have exactly one intended correct answer.
+3. Have a logically explainable solution.
+4. Never depend on random guessing.
+5. Never contain contradictory information.
+6. Never contain an accidental second valid answer.
+7. Have mathematically correct hints.
+8. Have a mathematically correct explanation.
+
+Before completing the game, validate ALL 50 puzzles mathematically.
+
+==================================================
+PUZZLE TYPES
+==================================================
+
+Use multiple puzzle formats so the game does not feel repetitive.
+
+TYPE A — MATHEMATICAL RELATIONSHIPS
+
+Example:
+
+A + B = 60
+A - B = 40
+A / B = ?
+
+The player must calculate A and B and then determine the answer.
+
+TYPE B — GEOMETRIC NUMBER PUZZLES
+
+Use shapes such as:
+
+- Triangle
+- Circle
+- Square
+- Hexagon
+- Diamond
+- Cross
+- Other simple geometric arrangements
+
+Numbers can appear around or inside shapes. The player must discover the mathematical relationship and find the missing value.
+
+TYPE C — NUMBER PATTERNS
+
+Examples:
+
+2 → 6 → 18 → ?
+
+or:
+
+3, 7, 15, 31, ?
+
+The player identifies the mathematical pattern.
+
+TYPE D — NUMBER GRID PUZZLES
+
+Use:
+
+- 2×2 grids
+- 3×3 grids
+- 4×4 grids
+
+The player determines the missing number based on the mathematical relationship.
+
+TYPE E — MATH CROSS PUZZLES
+
+Create crossword-style mathematical grids.
+
+Rows and columns should follow valid mathematical relationships using:
+
++
+-
+×
+÷
+
+TYPE F — SHAPE RELATIONSHIP PUZZLES
+
+For example, numbers around a triangle produce a number at the bottom.
+
+Create different mathematical rules across different levels so players cannot simply memorize one formula.
+
+TYPE G — MIXED LOGIC PUZZLES
+
+Combine:
+
+- Arithmetic
+- Position
+- Shape
+- Number patterns
+- Multiple equations
+
+Use these mainly in later levels.
+
+==================================================
+GAMEPLAY LOOP
+==================================================
+
+The core loop should be:
+
+SELECT LEVEL
+→ SEE PUZZLE
+→ THINK
+→ ENTER ANSWER
+→ SUBMIT
+→ FEEDBACK
+→ REWARD
+→ NEXT LEVEL
+
+Correct answer:
+
+- Show satisfying success animation.
+- Highlight the correct answer.
+- Play a pleasant success sound.
+- Give coins/stars/reward.
+- Unlock the next level.
+- Show a "NEXT LEVEL" button.
+
+Wrong answer:
+
+- Show a subtle shake animation.
+- Give friendly feedback.
+- Do not punish the player harshly.
+- Allow the player to try again.
+
+==================================================
+VISUAL DESIGN
+==================================================
+
+The entire UI/UX must be colorful, modern, playful and premium.
+
+The screenshots are NOT the desired final visual design.
+
+Use an original casual puzzle-game aesthetic inspired by the visual excitement and progression feeling of games like Candy Crush.
+
+The emotional direction should be:
+
+COLORFUL + FUN + SMART + PREMIUM + REWARDING + POLISHED
+
+Use:
+
+- Purple
+- Blue
+- Cyan
+- Pink
+- Yellow
+- Orange
+- Green
+
+Use gradients carefully and consistently.
+
+Do not make every element a random color.
+
+Use:
+
+- Rounded cards
+- Soft shadows
+- Colorful backgrounds
+- Playful geometric decorations
+- Large friendly buttons
+- Modern typography
+- Smooth animations
+- Attractive icons
+- High readability
+
+Avoid making the application look like a calculator, textbook or boring educational application.
+
+==================================================
+HOME SCREEN
+==================================================
+
+Create an attractive home screen containing:
+
+HEADER:
+- Game logo/title
+- Player progress
+- Coin balance
+- Settings button
+
+MAIN AREA:
+
+Create a colorful adventure-style level journey rather than a boring rectangular list.
+
+The level path should be visually similar to a casual puzzle-game map:
+
+START
+↓
+LEVEL 1
+↓
+LEVEL 2
+↓
+LEVEL 3
+↓
+LEVEL 4
+...
+↓
+LEVEL 50
+
+Use a curved/winding path with colorful level nodes.
+
+Completed levels should look different from locked levels.
+
+The current level should be visually highlighted.
+
+==================================================
+LEVEL MAP
+==================================================
+
+Completed level:
+
+- Bright colorful node
+- Checkmark
+- Stars
+- Small celebration effect
+
+Current level:
+
+- Larger node
+- Glow/pulse animation
+- PLAY indication
+
+Locked level:
+
+- Lock icon
+- Muted appearance
+
+Milestone levels:
+
+10
+20
+30
+40
+50
+
+Make these visually special.
+
+==================================================
+PUZZLE SCREEN
+==================================================
+
+Keep the useful gameplay structure from the reference screenshots, but redesign the entire visual appearance.
+
+TOP BAR:
+
+- Back button
+- Level number
+- Progress indicator
+- Coins
+- Hint button
+
+Example:
+
+← LEVEL 17
+
+Add a colorful progress bar.
+
+==================================================
+PUZZLE CARD
+==================================================
+
+Place the actual mathematical puzzle inside a large rounded card.
+
+The card should have:
+
+- Modern rounded corners
+- Soft gradient or colorful accent
+- Subtle shadow
+- Spacious layout
+- Excellent contrast
+
+The mathematical puzzle must remain the main visual focus.
+
+Do not overcrowd the screen.
+
+==================================================
+MATHEMATICAL TEXT
+==================================================
+
+Use a modern, clean and highly readable font.
+
+Equations should be:
+
+- Large
+- Center aligned
+- Clearly spaced
+- Easy to read
+
+Example:
+
+A + B = 60
+
+A - B = 40
+
+A / B = ?
+
+The missing value/question mark should have a visually attractive treatment.
+
+==================================================
+ANSWER INPUT
+==================================================
+
+Create a large colorful answer field.
+
+Example:
+
+[        Answer        ]
+
+Below it create a custom numeric keypad.
+
+1   2   3
+4   5   6
+7   8   9
+←   0   ✓
+
+Buttons should have:
+
+- Rounded corners
+- Press animation
+- Haptic feedback
+- Clear typography
+
+Do not simply use the default Android calculator keyboard.
+
+==================================================
+HINT SYSTEM
+==================================================
+
+Add a hint button.
+
+Create 3 levels of hints.
+
+HINT 1:
+Give a small conceptual clue.
+
+HINT 2:
+Explain what mathematical relationship the player should look for.
+
+HINT 3:
+Give a stronger clue or partial calculation.
+
+Hints can consume coins.
+
+Do not reveal the complete answer immediately unless the player explicitly chooses to reveal it.
+
+==================================================
+REWARD SYSTEM
+==================================================
+
+Add a simple casual-game reward system.
+
+Players can earn:
+
+- Coins
+- Stars
+- Level completion rewards
+
+Example:
+
+3 STARS:
+Solved without hints and with limited attempts.
+
+2 STARS:
+Solved using one hint.
+
+1 STAR:
+Solved using multiple hints.
+
+Do not make the core game pay-to-win.
+
+==================================================
+ANIMATIONS
+==================================================
+
+Add polished micro-interactions:
+
+- Button press animation
+- Level node bounce
+- Correct answer animation
+- Wrong answer shake
+- Star burst
+- Coin reward animation
+- Level unlock animation
+- Smooth screen transitions
+- Progress bar animation
+
+Animations should be fast, smooth and satisfying.
+
+==================================================
+SOUND
+==================================================
+
+Add optional sound effects:
+
+- Button click
+- Correct answer
+- Wrong answer
+- Level completed
+- Level unlocked
+- Coin reward
+
+Settings must include:
+
+Sound: ON/OFF
+Music: ON/OFF
+Haptic Feedback: ON/OFF
+
+==================================================
+LEVEL COMPLETION
+==================================================
+
+After successfully solving a level, show a polished completion screen.
+
+Example:
+
+🎉
+
+LEVEL COMPLETE!
+
+⭐⭐⭐
+
+Great Job!
+
++20 Coins
+
+[ NEXT LEVEL ]
+
+[ LEVEL MAP ]
+
+Make level completion feel rewarding and satisfying.
+
+==================================================
+DAILY CHALLENGE
+==================================================
+
+Add a Daily Challenge section separate from the 50 main levels.
+
+Every day provide 10 brain teasers.
+
+Display:
+
+TODAY'S CHALLENGE
+
+1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 → 9 → 10
+
+After completing all 10 puzzles, provide a bonus reward.
+
+Daily puzzles must also be mathematically validated.
+
+Use controlled puzzle templates rather than generating potentially invalid random equations.
+
+==================================================
+GAME MODES
+==================================================
+
+Create:
+
+1. MAIN LEVELS
+Exactly 50 progressive levels.
+
+2. DAILY CHALLENGE
+10 puzzles per day.
+
+3. MATH CROSS
+Dedicated math crossword-style puzzles.
+
+4. PRACTICE
+Allow players to replay/practice puzzles.
+
+==================================================
+SETTINGS
+==================================================
+
+Create a polished Settings screen containing:
+
+- Sound ON/OFF
+- Music ON/OFF
+- Haptic Feedback ON/OFF
+- Light/Dark theme if implemented
+- Reset Progress
+- Privacy Policy
+- Terms of Service
+- About
+
+==================================================
+RESPONSIVE DESIGN
+==================================================
+
+The game must work correctly across different Android devices and screen sizes.
+
+Support:
+
+- Small phones
+- Standard phones
+- Large phones
+- Different aspect ratios
+
+Use responsive layouts.
+
+Do not hard-code dimensions based on the provided screenshots.
+
+Primary orientation should be PORTRAIT.
+
+==================================================
+ANDROID DEVELOPMENT
+==================================================
+
+Build this as a REAL production-quality Android application, not a static prototype.
+
+Use:
+
+- Kotlin
+- Jetpack Compose
+- Modern Android architecture
+- Material 3 where appropriate
+- State-driven UI
+- Local persistence
+
+Keep UI, game logic, puzzle data and progress management properly separated.
+
+==================================================
+LEVEL DATA ARCHITECTURE
+==================================================
+
+Do NOT hard-code every puzzle directly inside UI screens.
+
+Create a structured level model containing:
+
+- Level ID
+- Puzzle type
+- Difficulty
+- Puzzle data
+- Correct answer
+- Hint 1
+- Hint 2
+- Hint 3
+- Explanation
+- Star requirements
+
+Conceptually:
+
+Level
+├── id
+├── type
+├── difficulty
+├── puzzleData
+├── answer
+├── hints
+└── explanation
+
+Store all 50 levels in a clean, maintainable structure.
+
+==================================================
+PROGRESS SAVING
+==================================================
+
+Save player progress locally.
+
+Persist:
+
+- Highest unlocked level
+- Completed levels
+- Stars
+- Coins
+- Daily challenge progress
+- Settings
+
+When the player closes and reopens the app, progress must remain intact.
+
+==================================================
+PUZZLE VALIDATION
+==================================================
+
+THIS IS EXTREMELY IMPORTANT.
+
+Before completing the project, mathematically validate every one of the 50 main levels.
+
+For every puzzle verify:
+
+- Correct answer
+- Mathematical consistency
+- Exactly one intended answer
+- No ambiguity
+- Correct hints
+- Correct explanation
+- Appropriate difficulty
+- Proper difficulty progression
+
+Do not generate random puzzles without validation.
+
+Every puzzle must be genuinely solvable.
+
+==================================================
+DIFFICULTY CURVE
+==================================================
+
+Difficulty must progress smoothly:
+
+EASY
+→ EASY+
+→ MEDIUM
+→ MEDIUM+
+→ HARD
+→ VERY HARD
+→ EXPERT
+
+Introduce new puzzle mechanics gradually.
+
+Every 5–10 levels can introduce a new puzzle type or mechanic.
+
+Do not suddenly make one level impossibly harder than the previous level.
+
+==================================================
+ACCESSIBILITY
+==================================================
+
+Ensure:
+
+- Large readable text
+- Good contrast
+- Large touch targets
+- No tiny buttons
+- Clear feedback
+- Important information is not communicated by color alone
+
+==================================================
+PERFORMANCE
+==================================================
+
+The application should:
+
+- Launch quickly
+- Maintain smooth animations
+- Avoid unnecessary heavy dependencies
+- Work offline for the main 50 levels
+- Not require internet access to solve the core puzzles
+
+==================================================
+REFERENCE SCREENSHOTS
+==================================================
+
+Use the supplied screenshots only to understand:
+
+- General puzzle concept
+- Geometrical number puzzles
+- Level numbering
+- Level selection
+- Answer entry
+- Hint concept
+- Mathematical brain-teaser structure
+
+DO NOT COPY their:
+
+- UI
+- Colors
+- Typography
+- Branding
+- Layout
+- Assets
+- Visual identity
+
+Create a completely ORIGINAL visual design.
+
+==================================================
+FINAL QUALITY CHECK
+==================================================
+
+Before considering the project complete, test the complete flow:
+
+LAUNCH
+→ HOME
+→ LEVEL MAP
+→ LEVEL 1
+→ SOLVE PUZZLE
+→ CORRECT ANSWER
+→ REWARD
+→ NEXT LEVEL
+→ LEVEL MAP
+→ LEVEL UNLOCK
+→ HINT SYSTEM
+→ DAILY CHALLENGE
+→ MATH CROSS
+→ PRACTICE
+→ SETTINGS
+
+Check for:
+
+- Crashes
+- Broken buttons
+- Dead screens
+- Incorrect answers
+- Impossible puzzles
+- Ambiguous puzzles
+- UI overlap
+- Navigation bugs
+- Progress-saving bugs
+- Incorrect rewards
+- Incorrect level unlocking
+
+The final application must feel like a REAL polished Google Play Store casual puzzle game, not an AI-generated demo.
+
+Prioritize:
+
+1. Puzzle correctness
+2. 50-level progression
+3. Colorful and premium UI/UX
+4. Smooth gameplay
+5. Satisfying animations
+6. Clear navigation
+7. Reliable progress saving
+8. Offline functionality
+9. Performance
+10. Overall professional quality
+
+Build the complete game rather than merely creating a visual mockup.
